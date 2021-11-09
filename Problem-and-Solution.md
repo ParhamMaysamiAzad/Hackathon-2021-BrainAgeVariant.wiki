@@ -6,3 +6,12 @@ Solution :
 
 Dr. Kawashima's research was used at the time to develop BrainAge. We will be expanding on that to provide quality education by providing a means to train your brain to make learning and problem solving easier in the long term for users. We believe that everyone can benefit from this game and encourage everyone to try it.  
 
+Who, What, Where, When, Why
+
+To simplify our program, we've categorized the information into Who, What, When, and Why.
+
+What: it is addressing the lack of quality education in the world.
+Who: people around the world 
+Where: Typically areas in poverty or with poorer education statistics, but we believe it can benefit everyone
+When: As soon as it's released. The full effects may not take off until 5-10 years after continuous usage.
+Why: because quality education is the key to a better future and society. Nothing should be holding us back from that. 
