@@ -10,8 +10,8 @@ Who, What, Where, When, Why
 
 To simplify our program, we've categorized the information into Who, What, When, and Why.
 
-What: it is addressing the lack of quality education in the world.
-Who: people around the world 
-Where: Typically areas in poverty or with poorer education statistics, but we believe it can benefit everyone
-When: As soon as it's released. The full effects may not take off until 5-10 years after continuous usage.
-Why: because quality education is the key to a better future and society. Nothing should be holding us back from that. 
+What: it is addressing the lack of quality education in the world. <br>
+Who: people around the world <br>
+Where: Typically areas in poverty or with poorer education statistics, but we believe it can benefit everyone<br>
+When: As soon as it's released. The full effects may not take off until 5-10 years after continuous usage.<br>
+Why: because quality education is the key to a better future and society. Nothing should be holding us back from that. <br>
